@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rural Healthcare Voice Assistant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .api-info {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .endpoint {
+            margin: 10px 0;
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 5px;
+        }
+        .status {
+            text-align: center;
+            font-size: 1.2em;
+            margin: 20px 0;
+        }
+        .success {
+            color: #4caf50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏥 Rural Healthcare Voice Assistant</h1>
+        
+        <div class="status success">
+            ✅ Backend API is running successfully!
+        </div>
+        
+        <div class="api-info">
+            <h2>Available API Endpoints:</h2>
+            
+            <div class="endpoint">
+                <strong>GET /health</strong><br>
+                Health check endpoint
+            </div>
+            
+            <div class="endpoint">
+                <strong>POST /analyze_symptoms</strong><br>
+                Analyze symptoms and provide healthcare recommendations<br>
+                <em>Body: {"text": "I have chest pain and shortness of breath"}</em>
+            </div>
+            
+            <div class="endpoint">
+                <strong>GET /emergency_contacts</strong><br>
+                Get emergency contact information
+            </div>
+            
+            <div class="endpoint">
+                <strong>GET /demo</strong><br>
+                Run demo scenarios
+            </div>
+        </div>
+        
+        <div class="api-info">
+            <h2>Frontend Application:</h2>
+            <p>The React frontend should be running on <strong>http://localhost:3000</strong></p>
+            <p>If not started, run: <code>cd frontend && npm start</code></p>
+        </div>
+        
+        <div class="api-info">
+            <h2>System Features:</h2>
+            <ul>
+                <li>🎤 Voice-first interaction with speech recognition</li>
+                <li>🤖 Machine Learning-powered symptom analysis</li>
+                <li>🌍 Multilingual support (English, Spanish, French)</li>
+                <li>🚨 Emergency contact integration</li>
+                <li>📱 Mobile-responsive design for rural areas</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
