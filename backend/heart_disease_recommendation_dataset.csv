@@ -1,0 +1,31 @@
+Symptom,Possible Condition,Recommendation,Severity Level,Urgency
+Chest Pain,Possible heart attack or angina,"Seek immediate medical help, rest and avoid movement",High,Emergency
+Shortness of Breath,Possible heart failure or heart attack,"Stop activity, sit upright, call emergency services",High,Emergency
+Dizziness,Possible low blood pressure or irregular heartbeat,"Sit down, drink water, monitor symptoms",Medium,Consult Doctor
+Palpitations,Possible arrhythmia or anxiety,"Avoid caffeine, relax, consult a doctor if frequent",Medium,Consult Doctor
+Fatigue,Possible early heart disease or stress,"Get enough rest, eat healthy, visit doctor if it continues",Low,Consult Doctor
+Swelling in Legs,Possible fluid buildup due to heart failure,"Elevate legs, reduce salt intake, see doctor",High,Consult Doctor
+Nausea with Chest Discomfort,Possible heart attack,Seek immediate medical help,High,Emergency
+Sweating without Reason,Possible heart attack or stress,"Rest, check for other symptoms, call emergency if pain continues",High,Emergency
+Back Pain with Chest Pressure,Possible cardiac problem,"Call emergency help, avoid exertion",High,Emergency
+Jaw Pain with Chest Pain,Possible heart attack symptom,Call emergency service immediately,High,Emergency
+Fainting,Possible arrhythmia or low blood flow,"Lie down, raise legs, seek medical help",High,Consult Doctor
+Rapid Heartbeat,Possible arrhythmia,"Sit down, breathe deeply, see doctor",Medium,Consult Doctor
+Irregular Pulse,Possible heart rhythm issue,"Get ECG test, consult cardiologist",Medium,Consult Doctor
+Cold Sweat,Possible sign of heart attack,"Call emergency, keep calm and rest",High,Emergency
+Tightness in Chest,Possible angina or blocked artery,"Stop activity, take deep breaths, seek help",High,Emergency
+Pain Spreading to Arm,Possible heart attack,Go to hospital immediately,High,Emergency
+Rapid Breathing,Possible anxiety or heart failure,"Rest, control breathing, seek doctor if continues",Medium,Consult Doctor
+Bluish Lips,Possible poor oxygen due to heart issue,Seek medical care immediately,High,Emergency
+Loss of Appetite,Possible heart failure,"Eat light food, visit doctor",Low,Consult Doctor
+Sudden Weakness,Possible low oxygen or heart issue,"Sit or lie down, call doctor",Medium,Consult Doctor
+Swollen Ankles,Possible fluid buildup due to heart failure,"Reduce salt, elevate legs, see doctor",Medium,Consult Doctor
+Chest Pressure After Exercise,Possible angina,"Stop activity, rest, consult doctor",High,Consult Doctor
+Short Breath at Night,Possible heart failure,"Keep head raised, visit doctor",High,Consult Doctor
+Lightheadedness,Possible low blood pressure,"Sit or lie down, drink water, rest",Medium,Consult Doctor
+Persistent Cough,Possible fluid in lungs due to heart failure,See doctor soon,Medium,Consult Doctor
+Swelling in Abdomen,Possible heart-related fluid buildup,"Avoid salty food, see doctor",Medium,Consult Doctor
+Difficulty in Walking Short Distance,Possible heart disease,"Rest, visit cardiologist",Medium,Consult Doctor
+Rapid Fatigue During Activity,Possible weak heart muscles,"Stop and rest, get check-up",Medium,Consult Doctor
+Chest Heaviness,Possible blockage in arteries,"Call emergency, do not ignore",High,Emergency
+Loss of Consciousness,Possible heart rhythm issue,Seek immediate medical help,High,Emergency
